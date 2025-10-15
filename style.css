@@ -1,0 +1,16 @@
+body {
+    background: url(back-need.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.clock {
+    text-align: center;
+    margin: 350px auto;
+    font-size: 8rem;
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.clock span {
+    padding: 20px;
+
+}
